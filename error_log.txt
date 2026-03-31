@@ -1,0 +1,2 @@
+[2026-03-27 17:32:51] ERROR in trigger_connection_error: ConnectionError — No connection could be made
+[2026-03-27 17:32:52] ERROR in trigger_http_error: HTTPError — 404 Not Found for product ID 999
